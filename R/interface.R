@@ -1,4 +1,4 @@
-interfaceExample <- function(jaspResults, dataset, options) {
+interfaceExampleInternal <- function(jaspResults, dataset, options) {
   # Just show the options as they are understood the R backend
   jaspResults[["explanation"]] <- createJaspHtml(title = "User inputs, returned as html",
                                                  text = sprintf("Here we show, for pedagogical purposes, the user inputs as they are understood by the R backend."))

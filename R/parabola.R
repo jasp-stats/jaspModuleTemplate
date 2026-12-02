@@ -1,4 +1,4 @@
-parabola <- function(jaspResults, dataset, options) {
+parabolaInternal <- function(jaspResults, dataset, options) {
   # Analysis
   f <- function(x) { options$a * x^2 } # Function to be plotted
   p <- ggplot2::ggplot() +             # Plotting command

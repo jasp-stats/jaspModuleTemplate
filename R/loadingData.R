@@ -1,4 +1,4 @@
-processTable <- function(jaspResults, dataset, options) {
+processTableInternal <- function(jaspResults, dataset, options) {
 
   # Auxiliary function.
   # Returns TRUE if and only if an option has been assigned in the GUI

@@ -18,6 +18,7 @@
 ## Added
 * Added NEWS.md
 * Added workflow to remind users to update their `NEWS.md`.
+* Added R wrappers for the analyses (`hasWrappers: true`), with their help files and the workflow that regenerates them.
 * Added workflow to auto-bump version when user does not do so.
 
 ---

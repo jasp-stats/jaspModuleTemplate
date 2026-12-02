@@ -14,6 +14,7 @@ Description
 	icon        : "exampleIcon.png" // Located in /inst/icons/
 	preloadData: true
 	requiresData: true
+	hasWrappers: true
 
 	GroupTitle
 	{

@@ -21,6 +21,9 @@
 * Added R wrappers for the analyses (`hasWrappers: true`), with their help files and the workflow that regenerates them.
 * Added workflow to auto-bump version when user does not do so.
 
+## Changed
+* The suggested schedule for the unit-test workflow now runs twice a week (Monday and Thursday) instead of every weekday.
+
 ---
 
 # jaspModuleTemplate 0.1.0
